@@ -273,5 +273,230 @@
     "vista": "certs/TCG-CI-2026-011.jpg",
     "pdf": "certs/TCG-CI-2026-011.pdf",
     "empresa": "Caja Maynas"
+  },
+  {
+    "codigo": "TCG-CI-2026-013",
+    "nombre": "Andy Pool Rios Garcia",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-013.png",
+    "vista": "certs/TCG-CI-2026-013.jpg",
+    "pdf": "certs/TCG-CI-2026-013.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-014",
+    "nombre": "Bryan Adhemir Abimael Guerra Vidalon",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-014.png",
+    "vista": "certs/TCG-CI-2026-014.jpg",
+    "pdf": "certs/TCG-CI-2026-014.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-015",
+    "nombre": "Carlos Manuel Grandez Chota",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-015.png",
+    "vista": "certs/TCG-CI-2026-015.jpg",
+    "pdf": "certs/TCG-CI-2026-015.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-016",
+    "nombre": "Jerson Alejandro Solsol Saavedra",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-016.png",
+    "vista": "certs/TCG-CI-2026-016.jpg",
+    "pdf": "certs/TCG-CI-2026-016.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-017",
+    "nombre": "Garry Edward Burga Garcia",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-017.png",
+    "vista": "certs/TCG-CI-2026-017.jpg",
+    "pdf": "certs/TCG-CI-2026-017.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-018",
+    "nombre": "Blanca Isabel Dahua Tulumba",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-018.png",
+    "vista": "certs/TCG-CI-2026-018.jpg",
+    "pdf": "certs/TCG-CI-2026-018.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-019",
+    "nombre": "Karla Nella Castillo Ruiz",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-019.png",
+    "vista": "certs/TCG-CI-2026-019.jpg",
+    "pdf": "certs/TCG-CI-2026-019.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-020",
+    "nombre": "Leydi Ying Huayta Camones",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-020.png",
+    "vista": "certs/TCG-CI-2026-020.jpg",
+    "pdf": "certs/TCG-CI-2026-020.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-021",
+    "nombre": "María Yolanda Flores Flores",
+    "empresa": "Caja Maynas",
+    "area": "",
+    "capacitacion": "MODELO INTEGRADO DE RIESGO Y VALOR (MIRV) - CRÉDITOS PRENDARIOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 6 y 9 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-11-09",
+    "imagen": "certs/TCG-CI-2026-021.png",
+    "vista": "certs/TCG-CI-2026-021.jpg",
+    "pdf": "certs/TCG-CI-2026-021.pdf"
   }
 ]
