@@ -498,5 +498,30 @@
     "imagen": "certs/TCG-CI-2026-021.png",
     "vista": "certs/TCG-CI-2026-021.jpg",
     "pdf": "certs/TCG-CI-2026-021.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-022",
+    "nombre": "Valeria chiroque",
+    "empresa": "",
+    "area": "",
+    "capacitacion": "DESARROLLO DE MODELO DE COBRANZA CAJA ICA",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realiza las fechas 1 y 3 de Diciembre",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-03",
+    "imagen": "certs/TCG-CI-2026-022.png",
+    "vista": "certs/TCG-CI-2026-022.jpg",
+    "pdf": "certs/TCG-CI-2026-022.pdf"
   }
 ]
