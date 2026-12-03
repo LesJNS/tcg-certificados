@@ -523,5 +523,80 @@
     "imagen": "certs/TCG-CI-2026-022.png",
     "vista": "certs/TCG-CI-2026-022.jpg",
     "pdf": "certs/TCG-CI-2026-022.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-023",
+    "nombre": "María Fernanda Torres Rojas",
+    "empresa": "Comercial Los Andes S.A.",
+    "area": "TI",
+    "capacitacion": "INTRODUCCIÓN A POWER BI",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 5 y 20 de octubre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-03",
+    "imagen": "certs/TCG-CI-2026-023.png",
+    "vista": "certs/TCG-CI-2026-023.jpg",
+    "pdf": "certs/TCG-CI-2026-023.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-024",
+    "nombre": "Carlos Alberto Quispe Mendoza",
+    "empresa": "Financiera Horizonte Ficticia S.A.",
+    "area": "Riesgos",
+    "capacitacion": "GESTIÓN DEL RIESGO CREDITICIO",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 9 y 16 de octubre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-03",
+    "imagen": "certs/TCG-CI-2026-024.png",
+    "vista": "certs/TCG-CI-2026-024.jpg",
+    "pdf": "certs/TCG-CI-2026-024.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-025",
+    "nombre": "Lucía Alejandra Paredes Salas",
+    "empresa": "Soluciones Pacífico Demo S.A.C.",
+    "area": "Analítica",
+    "capacitacion": "ANÁLISIS DE DATOS CON PYTHON",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizadas los días 3 y 17 de noviembre de 2026.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-03",
+    "imagen": "certs/TCG-CI-2026-025.png",
+    "vista": "certs/TCG-CI-2026-025.jpg",
+    "pdf": "certs/TCG-CI-2026-025.pdf"
   }
 ]
