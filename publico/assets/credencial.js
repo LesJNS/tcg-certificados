@@ -93,10 +93,11 @@
     }
 
     var png = $("dl-png"), pdf = $("dl-pdf");
+    var archivo = String(c.nombre || "").replace(/[\\/:*?"<>|]/g, " ").replace(/\s+/g, " ").replace(/^[. ]+|[. ]+$/g, "") || c.codigo;
     png.href = "/certs/" + c.codigo + ".png";
-    png.setAttribute("download", c.codigo + ".png");
+    png.setAttribute("download", archivo + ".png");
     pdf.href = "/certs/" + c.codigo + ".pdf";
-    pdf.setAttribute("download", c.codigo + ".pdf");
+    pdf.setAttribute("download", archivo + ".pdf");
     if (revocado) {
       png.setAttribute("aria-disabled", "true");
       pdf.setAttribute("aria-disabled", "true");
