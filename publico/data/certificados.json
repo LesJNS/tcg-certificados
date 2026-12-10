@@ -598,5 +598,630 @@
     "imagen": "certs/TCG-CI-2026-025.png",
     "vista": "certs/TCG-CI-2026-025.jpg",
     "pdf": "certs/TCG-CI-2026-025.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-055",
+    "nombre": "Adán Marcos Cuadros",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Análisis de Riesgo",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-055.png",
+    "vista": "certs/TCG-CI-2026-055.jpg",
+    "pdf": "certs/TCG-CI-2026-055.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-056",
+    "nombre": "Adriana Isla Torres",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Validación y Seguimiento de Modelos",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-056.png",
+    "vista": "certs/TCG-CI-2026-056.jpg",
+    "pdf": "certs/TCG-CI-2026-056.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-057",
+    "nombre": "Armando Andres Magan Ramos",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Analítica Avanzada",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-057.png",
+    "vista": "certs/TCG-CI-2026-057.jpg",
+    "pdf": "certs/TCG-CI-2026-057.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-058",
+    "nombre": "Armando Giraldo Reyes",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Gerencia de Riesgos",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-058.png",
+    "vista": "certs/TCG-CI-2026-058.jpg",
+    "pdf": "certs/TCG-CI-2026-058.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-059",
+    "nombre": "Carlos Alfredo Chavez Nieto",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Gerencia de Tecnología de la Información",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-059.png",
+    "vista": "certs/TCG-CI-2026-059.jpg",
+    "pdf": "certs/TCG-CI-2026-059.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-060",
+    "nombre": "Cesar Junior Carrasco Hermosa",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Validación y Seguimiento de Modelos",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-060.png",
+    "vista": "certs/TCG-CI-2026-060.jpg",
+    "pdf": "certs/TCG-CI-2026-060.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-061",
+    "nombre": "Christian Israel Cornejo Zapata",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Inteligencia Comercial",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-061.png",
+    "vista": "certs/TCG-CI-2026-061.jpg",
+    "pdf": "certs/TCG-CI-2026-061.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-062",
+    "nombre": "Fredy Ronald Ticona Balcon",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Finanzas",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-062.png",
+    "vista": "certs/TCG-CI-2026-062.jpg",
+    "pdf": "certs/TCG-CI-2026-062.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-063",
+    "nombre": "Frescia Yosselin Avalos Alvarado",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Validación y Seguimiento de Modelos",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-063.png",
+    "vista": "certs/TCG-CI-2026-063.jpg",
+    "pdf": "certs/TCG-CI-2026-063.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-064",
+    "nombre": "Gemma Natali Aybar Yllescas",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Unidad de Continuidad del Negocio",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-064.png",
+    "vista": "certs/TCG-CI-2026-064.jpg",
+    "pdf": "certs/TCG-CI-2026-064.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-065",
+    "nombre": "Gianlucas Pierre Echevarria Can",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Riesgo Operacional",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-065.png",
+    "vista": "certs/TCG-CI-2026-065.jpg",
+    "pdf": "certs/TCG-CI-2026-065.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-066",
+    "nombre": "Hector Enrique Aguilar Ramirez",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Analítica Avanzada",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-066.png",
+    "vista": "certs/TCG-CI-2026-066.jpg",
+    "pdf": "certs/TCG-CI-2026-066.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-067",
+    "nombre": "Jose Alejandro Jayo Gomez",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Gerencia de Tecnología de la Información",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-067.png",
+    "vista": "certs/TCG-CI-2026-067.jpg",
+    "pdf": "certs/TCG-CI-2026-067.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-068",
+    "nombre": "Jose Enrique Oscco De La Cruz",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Inteligencia Comercial",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-068.png",
+    "vista": "certs/TCG-CI-2026-068.jpg",
+    "pdf": "certs/TCG-CI-2026-068.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-069",
+    "nombre": "Juan Daniel Limascca Bernaola",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Analítica Avanzada",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-069.png",
+    "vista": "certs/TCG-CI-2026-069.jpg",
+    "pdf": "certs/TCG-CI-2026-069.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-070",
+    "nombre": "Julio Enrique Olaechea Moron",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Supervisión de Riesgo de Crédito",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-070.png",
+    "vista": "certs/TCG-CI-2026-070.jpg",
+    "pdf": "certs/TCG-CI-2026-070.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-071",
+    "nombre": "Luis Eduardo Chavez Zapata",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Análisis de Riesgo",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-071.png",
+    "vista": "certs/TCG-CI-2026-071.jpg",
+    "pdf": "certs/TCG-CI-2026-071.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-072",
+    "nombre": "Luis Gustavo Espino Valenzuela",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Inteligencia Comercial",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-072.png",
+    "vista": "certs/TCG-CI-2026-072.jpg",
+    "pdf": "certs/TCG-CI-2026-072.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-073",
+    "nombre": "Luis Santiago Magallanes Aldana",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Validación y Seguimiento de Modelos",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-073.png",
+    "vista": "certs/TCG-CI-2026-073.jpg",
+    "pdf": "certs/TCG-CI-2026-073.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-074",
+    "nombre": "Lupe Mabel Escalante Alay",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Supervisión de Riesgo de Crédito",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-074.png",
+    "vista": "certs/TCG-CI-2026-074.jpg",
+    "pdf": "certs/TCG-CI-2026-074.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-075",
+    "nombre": "Martin Alexander Saravia Belleza",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Unidad de Continuidad del Negocio",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-075.png",
+    "vista": "certs/TCG-CI-2026-075.jpg",
+    "pdf": "certs/TCG-CI-2026-075.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-076",
+    "nombre": "Miguel Francisco Sanchez Casma",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Analítica Avanzada",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-076.png",
+    "vista": "certs/TCG-CI-2026-076.jpg",
+    "pdf": "certs/TCG-CI-2026-076.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-077",
+    "nombre": "Mijail Tapia Acuña",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Clientes Empresariales",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-077.png",
+    "vista": "certs/TCG-CI-2026-077.jpg",
+    "pdf": "certs/TCG-CI-2026-077.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-078",
+    "nombre": "Oscar Francisco Misaico Rojas",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Supervisión de Riesgo de Crédito",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-078.png",
+    "vista": "certs/TCG-CI-2026-078.jpg",
+    "pdf": "certs/TCG-CI-2026-078.pdf"
+  },
+  {
+    "codigo": "TCG-CI-2026-079",
+    "nombre": "Paul Thyrone Vega Mendoza",
+    "empresa": "CMAC Ica S.A.",
+    "area": "Dpto. de Analítica Avanzada",
+    "capacitacion": "SOLUCIÓN DE DATOS Y GOBIERNO DE DATOS",
+    "frase": "Ha participado en las capacitaciones de:",
+    "fechas": "Realizada el día 20 de mayo de 2026, con una duración de 3 horas.",
+    "emisor": "Towers Consulting Group (TCG)",
+    "firmantes": [
+      {
+        "nombre": "Juan Carlos Torres Napa",
+        "cargo": "Chief Data & AI Officer - TCG"
+      },
+      {
+        "nombre": "Ángela Carpio Zamudio",
+        "cargo": "Data & Analytics Manager - TCG"
+      }
+    ],
+    "estado": "vigente",
+    "fecha_emision": "2026-12-10",
+    "imagen": "certs/TCG-CI-2026-079.png",
+    "vista": "certs/TCG-CI-2026-079.jpg",
+    "pdf": "certs/TCG-CI-2026-079.pdf"
   }
 ]
